@@ -1,0 +1,26 @@
+# Sekrety i konfiguracje lokalne (NIGDY nie commitować)
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+secrets.*
+credentials*.json
+application_default_credentials.json
+
+# Konfiguracja MCP z prawdziwym kluczem API
+mcp_config.json
+**/mcp_config.json
+!mcp_config.example.json
+
+# Pliki tymczasowe i edytory
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.tmp
+*~
+.vscode/
+.idea/
